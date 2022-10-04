@@ -1,6 +1,6 @@
 **Choose your operating system.**
 <br/><br/>
-Linux: <br/>
-Windows: <br/>
-MacOS: <br/>
-Plesk: 
+🐧 Linux: <br/>
+ MacOS: <br/>
+🐧 Plesk: <br/>
+⊞ Windows: 
