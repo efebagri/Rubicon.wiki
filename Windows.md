@@ -15,9 +15,11 @@
 <img src="https://user-images.githubusercontent.com/81169584/193898720-2a27de83-662f-4eeb-a4b2-6c2da777cebf.png" height="400"><br/>
 - **Step 2: Here we extend the document root directory to /public only.**<br/>
 <img src="https://user-images.githubusercontent.com/81169584/193900399-2d56323b-df78-448f-a3af-cfad1ea88661.png" height="400"><br/>
-- **Step 3: Now customize the .env (configuration file). The database information and the page URL are required for this. For the page URL, it is important to note that a backslash "/" must be entered after the URL.**<br/>
+- **Step 3: Then upload all files to the webspace and create a database. Once the database is created, log in via PhpMyAdmin and import the provided .sql file.**<br/>
+<img src="https://user-images.githubusercontent.com/81169584/193910276-ec97d544-a6b2-4926-8c63-ad8eea751dc2.png" height="400"><br/>
+- **Step 4: Now customize the .env (configuration file). The database information and the page URL are required for this. For the page URL, it is important to note that a backslash "/" must be entered after the URL.**<br/>
 <img src="https://user-images.githubusercontent.com/81169584/193903325-76027f04-1a46-4cbb-b7e7-99a8e7ab9225.png" height="400"><br/>
-- **Step 4: Now one last step is necessary. You have to use the PHP Composer. For this you have to download the composer.phar and put it in your root directory.**<br/>
+- **Step 5: Now one last step is necessary. You have to use the PHP Composer. For this you have to download the composer.phar and put it in your root directory.**<br/>
 [[🢛 Download]](https://getcomposer.org/download/2.4.2/composer.phar)<br/>
 <img src="https://user-images.githubusercontent.com/81169584/193904850-c608a90f-7328-4c7e-b62a-d26bab2518e5.png" height="400"><br/>
 <br/>
